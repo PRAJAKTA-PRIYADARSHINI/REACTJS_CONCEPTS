@@ -1,0 +1,38 @@
+
+.card{
+    height:500px;
+    width:400px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.715) ;
+    border-radius: 20px;
+    background-color:beige;
+}
+.image{
+    height:50%;
+    width:100%;
+    padding:5px;
+    
+}
+.image img{
+    height:100%;
+    width:100%;
+    border-radius: 20px;
+    object-fit: cover;
+    
+}
+.about{
+    height:50%;
+    width:100%;
+    padding: 20px;
+    display: grid;
+    place-items: center;
+}
+.about p{
+    font-weight: 600;
+}
+.about button{
+    width:150px;
+    height:25px;
+    border-radius: 20px;
+    background-color: green;
+    border: none;
+}

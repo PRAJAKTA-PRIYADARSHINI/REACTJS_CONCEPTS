@@ -1,0 +1,40 @@
+
+ .c{
+    height:500px;
+    width:400px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.715) ;
+    border-radius: 20px;
+    background-color: beige;
+    display: flex;
+    padding: 5px;
+   
+ }
+.cards{
+    height:100%;
+    width:100%;
+    border-radius: 20px;
+    /* background-image:url(https://i.pinimg.com/236x/4d/91/58/4d915862f4d3453fdcb9ce8c2bff2020.jpg); */
+    background-image: url(https://www.profilebakery.com/wp-content/uploads/2025/05/sunset-shooting-2-796x1024.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+     color: white;
+}
+
+.abouts{
+    height:50%;
+    width:100%;
+    margin-top: 65%;
+    padding: 20px;
+    display: grid;
+    place-items: center;
+}
+.abouts p{
+    font-weight: 600;
+}
+.abouts button{
+    width:150px;
+    height:25px;
+    border-radius: 20px;
+    background-color: green;
+    border: none;
+}
